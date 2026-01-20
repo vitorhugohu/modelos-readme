@@ -11,6 +11,11 @@ Para rodar o projeto basta dar dois cliques no arquivo *index.html* uma vez que 
 
 Alternativamente, você também pode utilizar a extensão [Live Server](https://marketplace.visualstudio.com/items?itemName=ritwickdey.LiveServer) da IDE Visual Studio Code para rodar o projeto.
 
+```
+   npm i
+   npm run dev
+```
+
 ## 🕹️ Como usar este projeto
 Uma vez que a aplicação esteja rodando, você pode clicar nos circulos coloridos que são mostrados na página para alterar a cor de fundo página. A cor será alterada de acordo com o botão que você pressionar.
 
